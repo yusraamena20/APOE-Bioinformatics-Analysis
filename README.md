@@ -4,7 +4,7 @@ A multi-tool genomic analysis of the **APOE (Apolipoprotein E) gene**, one of th
 
 ## 🧬 Background
 
-The APOE gene encodes apolipoprotein E, a protein central to lipid transport and clearance in the brain and bloodstream. Three major isoforms exist — **ε2, ε3, and ε4** — with APOE ε4 being the strongest known genetic risk factor for late-onset Alzheimer's disease. Understanding the gene's sequence, known variants, and protein interaction network has direct relevance to neurodegeneration research and precision medicine.
+The APOE gene encodes apolipoprotein E, a protein central to lipid transport and clearance in the brain and bloodstream. Three major isoforms exist - **ε2, ε3, and ε4** with APOE ε4 being the strongest known genetic risk factor for late-onset Alzheimer's disease. Understanding the gene's sequence, known variants, and protein interaction network has direct relevance to neurodegeneration research and precision medicine.
 
 ## 🔧 Tools & Methods
 
@@ -19,12 +19,12 @@ The APOE gene encodes apolipoprotein E, a protein central to lipid transport and
 ## 📊 Key Findings
 
 - **Sequence conservation:** BLAST analysis revealed high conservation of APOE across mammalian species, particularly in the receptor-binding and lipid-binding domains, underscoring the gene's essential function
-- **Clinically significant variants:** ClinVar analysis identified variants associated with altered Alzheimer's risk, hyperlipoproteinemia, and cardiovascular disease — with the rs429358 and rs7412 SNPs defining the ε2/ε3/ε4 isoforms
+- **Clinically significant variants:** ClinVar analysis identified variants associated with altered Alzheimer's risk, hyperlipoproteinemia, and cardiovascular disease - with the rs429358 and rs7412 SNPs defining the ε2/ε3/ε4 isoforms
 - **Protein interaction network:** Cytoscape network analysis revealed APOE's extensive interactions with lipid receptors (LDLR, LRP1), apolipoproteins (APOC1, APOC2), and Alzheimer's-associated proteins (APP, PSEN1), highlighting its central hub role in lipid metabolism and neurological pathways
 
 ## 🌐 Interactive Analysis
 
-This project includes an interactive HTML walkthrough (built with Twine) that guides users through the bioinformatics workflow step by step — from sequence retrieval to network interpretation.
+This project includes an interactive HTML walkthrough (built with Twine) that guides users through the bioinformatics workflow step by step - from sequence retrieval to network interpretation.
 
 👉 [View the interactive analysis](https://yusraamena20.github.io/APOE-Bioinformatics-Analysis/)
 
@@ -45,5 +45,5 @@ APOE-Bioinformatics-Analysis/
 
 ## 👩‍🔬 Author
 
-**Yusra Amena** — Biological Sciences (Genetics & Cell Biology), SIUE  
+**Yusra Amena** - Biological Sciences (Genetics & Cell Biology), SIUE  
 [LinkedIn](https://www.linkedin.com/in/yusra-amena-a6a991248/) · [GitHub](https://github.com/yusraamena20)
